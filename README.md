@@ -18,17 +18,17 @@
 
 ## ⏳ Coding Time
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-68%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-71%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-41%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-44%20hrs-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                77 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-🌆 Daytime                50 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-🌃 Evening                77 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.88 % 
-🌙 Night                  444 commits         █████████████████░░░░░░░░   68.52 % 
+🌞 Morning                78 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+🌆 Daytime                50 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+🌃 Evening                95 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
+🌙 Night                  444 commits         █████████████████░░░░░░░░   66.57 % 
 ```
 
 
@@ -38,47 +38,47 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-JavaScript               6 hrs 55 mins       ██████████████████░░░░░░░   71.12 % 
-Markdown                 1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.80 % 
-Bash                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
-Git Config               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+JavaScript               7 hrs 45 mins       ██████████████████░░░░░░░   72.95 % 
+Markdown                 1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Bash                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+Git Config               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 5 mins        ████████████████░░░░░░░░░   62.61 % 
-OpenCode                 3 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   31.19 % 
-Copilot CLI              36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.18 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+VS Code                  6 hrs 11 mins       ███████████████░░░░░░░░░░   58.23 % 
+OpenCode                 3 hrs 50 mins       █████████░░░░░░░░░░░░░░░░   36.09 % 
+Copilot CLI              36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Windows                  9 hrs 44 mins       █████████████████████████   100.00 % 
+Windows                  10 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 45 mins (89.9%)
+⏱ AI Coding Time: 9 hrs 27 mins (88.8%)
 
-✍️ 9,578 lines written by AI, 162 lines written by hand (98.34% AI-written)
+✍️ 4,060 lines written by AI, 196 lines written by hand (95.39% AI-written)
 
-🔤 2,595,283 Input Tokens, 797,818 Output Tokens
+🔤 2,456,979 Input Tokens, 661,997 Output Tokens
 
-💵 $485.52 Estimated AI Cost This Week
+💵 $374.79 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 70 AI Prompts
+🧠 5 AI Sessions, 97 AI Prompts
 
-Opencode-Cli             6,732 lines         ██████████████░░░░░░░░░░░   54.80 % 
-Vscode                   5,370 lines         ███████████░░░░░░░░░░░░░░   43.71 % 
-GPT                      183 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+Vscode                   2,460 lines         █████████████░░░░░░░░░░░░   50.97 % 
+Opencode-Cli             2,183 lines         ███████████░░░░░░░░░░░░░░   45.23 % 
+GPT                      183 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.34% of written lines came from AI
-📝 Concise Prompter — average 231 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 2.31% of changed lines were hand-edited
+🤖 AI-Driven — 95.39% of written lines came from AI
+📝 Concise Prompter — average 197 characters per prompt
+🔁 Iterative Prompter — average 19 prompts per session
+🚀 High AI Trust — 5.87% of changed lines were hand-edited
 ```
 
 
- Last Updated on 12/12/2026 13:53:53 UTC
+ Last Updated on 13/12/2026 11:57:58 UTC
 <!--END_SECTION:waka-->
 </div>
