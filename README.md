@@ -38,46 +38,46 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-JavaScript               12 hrs 11 mins      ██████████████░░░░░░░░░░░   56.55 % 
-Markdown                 7 hrs 32 mins       █████████░░░░░░░░░░░░░░░░   34.98 % 
-JSON                     1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-Bash                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
-Git Config               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+JavaScript               10 hrs 35 mins      ██████████████░░░░░░░░░░░   55.55 % 
+Markdown                 6 hrs 57 mins       █████████░░░░░░░░░░░░░░░░   36.49 % 
+JSON                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
+Bash                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Git Config               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 
 🔥 Editors: 
-VS Code                  14 hrs 7 mins       ████████████████░░░░░░░░░   65.54 % 
-OpenCode                 7 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   34.46 % 
+VS Code                  12 hrs 26 mins      ████████████████░░░░░░░░░   65.19 % 
+OpenCode                 6 hrs 38 mins       █████████░░░░░░░░░░░░░░░░   34.81 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Windows                  21 hrs 33 mins      █████████████████████████   100.00 % 
+Windows                  19 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 38 mins (86.47%)
+⏱ AI Coding Time: 16 hrs 23 mins (85.98%)
 
-✍️ 6,465 lines written by AI, 2,286 lines written by hand (73.88% AI-written)
+✍️ 6,138 lines written by AI, 2,279 lines written by hand (72.92% AI-written)
 
-🔤 4,149,739 Input Tokens, 1,091,723 Output Tokens
+🔤 3,711,958 Input Tokens, 963,364 Output Tokens
 
-💵 $844.66 Estimated AI Cost This Week
+💵 $791.03 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 208 AI Prompts
+🧠 4 AI Sessions, 179 AI Prompts
 
-Vscode                   4,119 lines         █████████████░░░░░░░░░░░░   53.44 % 
-Opencode-Cli             3,588 lines         ████████████░░░░░░░░░░░░░   46.56 % 
+Vscode                   4,115 lines         ██████████████░░░░░░░░░░░   55.64 % 
+Opencode-Cli             3,281 lines         ███████████░░░░░░░░░░░░░░   44.36 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 73.88% of written lines came from AI
-📝 Concise Prompter — average 285 characters per prompt
-🔁 Iterative Prompter — average 42 prompts per session
-🔍 Hands-On Reviewer — 50.89% of changed lines were hand-edited
+🤖 AI-Driven — 72.92% of written lines came from AI
+📝 Concise Prompter — average 309 characters per prompt
+🔁 Iterative Prompter — average 45 prompts per session
+🔍 Hands-On Reviewer — 52.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 04:12:54 UTC
+ Last Updated on 19/12/2026 04:07:46 UTC
 <!--END_SECTION:waka-->
 </div>
