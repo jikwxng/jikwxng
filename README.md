@@ -18,9 +18,9 @@
 
 ## ⏳ Coding Time
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-87%20hrs%2051%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-87%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-57%20hrs%2034%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -38,46 +38,46 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-JavaScript               7 hrs 59 mins       ████████████░░░░░░░░░░░░░   49.95 % 
-Markdown                 6 hrs 43 mins       ███████████░░░░░░░░░░░░░░   42.04 % 
-JSON                     37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.89 % 
-Bash                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.92 % 
-Git Config               10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
+Markdown                 3 hrs 14 mins       ██████████████░░░░░░░░░░░   54.44 % 
+JavaScript               1 hr 57 mins        ████████░░░░░░░░░░░░░░░░░   32.90 % 
+JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+Git Config               5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 5 mins       █████████████████░░░░░░░░   69.28 % 
-OpenCode                 4 hrs 55 mins       ████████░░░░░░░░░░░░░░░░░   30.72 % 
+VS Code                  4 hrs 43 mins       ████████████████████░░░░░   79.42 % 
+OpenCode                 1 hr 13 mins        █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Windows                  16 hrs              █████████████████████████   100.00 % 
+Windows                  5 hrs 56 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 32 mins (84.59%)
+⏱ AI Coding Time: 4 hrs 47 mins (80.7%)
 
-✍️ 4,716 lines written by AI, 2,245 lines written by hand (67.75% AI-written)
+✍️ 345 lines written by AI, 1,242 lines written by hand (21.74% AI-written)
 
-🔤 3,055,262 Input Tokens, 741,071 Output Tokens
+🔤 1,448,088 Input Tokens, 194,815 Output Tokens
 
-💵 $629.39 Estimated AI Cost This Week
+💵 $283.95 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 141 AI Prompts
+🧠 3 AI Sessions, 51 AI Prompts
 
-Opencode-Cli             2,880 lines         █████████████░░░░░░░░░░░░   53.19 % 
-Vscode                   2,535 lines         ████████████░░░░░░░░░░░░░   46.81 % 
+Opencode-Cli             738 lines           █████████████████░░░░░░░░   69.89 % 
+Vscode                   318 lines           ████████░░░░░░░░░░░░░░░░░   30.11 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 67.75% of written lines came from AI
-📝 Concise Prompter — average 347 characters per prompt
-🔁 Iterative Prompter — average 47 prompts per session
-🔍 Hands-On Reviewer — 59.99% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 21.74% of written lines came from AI
+📝 Concise Prompter — average 133 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
+🔍 Hands-On Reviewer — 91.95% of changed lines were hand-edited
 ```
 
 
- Last Updated on 20/12/2026 03:53:50 UTC
+ Last Updated on 21/12/2026 04:18:42 UTC
 <!--END_SECTION:waka-->
 </div>
