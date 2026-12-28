@@ -38,43 +38,22 @@
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-PowerShell               1 min               █████████████░░░░░░░░░░░░   52.28 % 
-Other                    0 secs              █████████░░░░░░░░░░░░░░░░   37.26 % 
-VBScript                 0 secs              ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  3 mins              █████████████████████████   99.94 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Windows                  2 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 0 secs (37.26%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 46,896 Input Tokens, 3,319 Output Tokens
-
-💵 $167.95 Estimated AI Cost This Week
-
-🧠 1 AI Sessions, 1 AI Prompts
-
-Opencode-Cli             399 lines           ██████████████░░░░░░░░░░░   55.88 % 
-Vscode                   315 lines           ███████████░░░░░░░░░░░░░░   44.12 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 243 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 27/12/2026 04:38:55 UTC
+ Last Updated on 28/12/2026 05:01:11 UTC
 <!--END_SECTION:waka-->
 </div>
